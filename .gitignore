@@ -1,0 +1,33 @@
+# Build output
+.gradle/
+.gradle-home/
+.gradle-project-cache/
+.gradle-tmp/
+build/
+bin/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local dev runtime — worlds, logs, usercache, options
+run/
+logs/
+*.log
+tmp/
+releases/
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+.antigravitycli/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
